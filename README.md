@@ -1,4 +1,6 @@
 # TableJourney and Cork & Curve MCP servers
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lewismvaughan-tablejourney-mcp-26471d2c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lewismvaughan-tablejourney-mcp-26471d2c)
+
 
 Two public, remote MCP servers over editorially verified travel data. No key, no sign-up to read. Hosted; nothing to install.
 
